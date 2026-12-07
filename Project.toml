@@ -1,10 +1,9 @@
-version = "26.2.5+0"
+version = "26.2.6+0"
 name = "Lavapipe_jll"
 uuid = "89601188-ea2b-501d-a121-fa144db6cabf"
 
 [deps]
 Xorg_libxcb_jll = "c7cfdc94-dc32-55de-ac96-5a1b8d977c5b"
-Expat_jll = "2e619515-83b5-522b-bb60-26c02a35a201"
 Xorg_libX11_jll = "4f6342f7-b3d2-589e-9d20-edeb45f2b2bc"
 libdrm_jll = "8e53e030-5e6c-5a89-a30b-be5b7263a166"
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
@@ -20,7 +19,6 @@ Xorg_xorgproto_jll = "c4d99508-4286-5418-9131-c86396af500b"
 
 [compat]
 Xorg_libxcb_jll = "1.17.1"
-Expat_jll = "2.6.5"
 Xorg_libX11_jll = "1.8.12"
 libdrm_jll = "2.4.134"
 Libdl = "< 0.0.1, 1"

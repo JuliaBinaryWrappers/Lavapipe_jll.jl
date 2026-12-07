@@ -6,7 +6,7 @@ os = "windows"
 
     [[Lavapipe.download]]
     sha256 = "b975931fbe54288f28ef7585c99e5515b2cd37433d2b47d4cd33dc1e1ff9c542"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.x86_64-w64-mingw32-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.x86_64-w64-mingw32-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "aarch64"
 git-tree-sha1 = "cdae9ee7ff338b651007f1bb6db62a059278d09f"
@@ -14,7 +14,7 @@ os = "macos"
 
     [[Lavapipe.download]]
     sha256 = "519cdacbdb8d162e517aa6ce9b03cc53abb6009a71c526357f9653c6cb452fbc"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.aarch64-apple-darwin.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.aarch64-apple-darwin.tar.gz"
 [[Lavapipe]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -24,7 +24,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "a4ef0016034d74a0889f66f42ab6a58eb96f1842f68c5e864044a327a385aa3e"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.aarch64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.aarch64-linux-gnu-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -34,7 +34,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "03d4c66b91ab8a61724c2cf70fe6a4bdccd28cadee386f37c7e662fbee5a597b"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.aarch64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.aarch64-linux-musl-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -45,7 +45,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "9f59098eddd2ff6e68d85ef53ef0de4ec3e0adde2455780d5a7678b75799f924"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -56,7 +56,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "0636f5906b9001ccdff130cf86c30fb3e89c9673b22da2be8b9fc9c9717bccf2"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.armv6l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -67,7 +67,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "d6009f7f6f812f9c64d609e4b4e20026d9db477c1492ca7c9b40c796c2ac20c3"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -78,7 +78,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "05f027e1a9a6e736e503dd430acb460c8d93585898966506729b2caa1994f017"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.armv7l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -88,7 +88,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "28abf2b5721cca5230ef08499f6a3c7b44b7d44b329987d15db6d93cbc6e009e"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.i686-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.i686-linux-gnu-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -98,7 +98,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "a27f63c03280914659dd744ef439b4074477402801abd8235dada26b2b8c5853"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.powerpc64le-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "x86_64"
 git-tree-sha1 = "d09e3ed2ace13b587b613a8bd2e4e51d686a493d"
@@ -106,7 +106,7 @@ os = "macos"
 
     [[Lavapipe.download]]
     sha256 = "da2a921f9b06629570e1a6d9ac5d9341e30660618c03d7523b9b54c654432b6b"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.x86_64-apple-darwin.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.x86_64-apple-darwin.tar.gz"
 [[Lavapipe]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -116,7 +116,7 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "187a1eb3bff6021650354d1629e4098bc4015457be14cdd7223551bfc962fbb7"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.x86_64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.x86_64-linux-gnu-cxx11.tar.gz"
 [[Lavapipe]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -126,4 +126,4 @@ os = "linux"
 
     [[Lavapipe.download]]
     sha256 = "c889c370c363b4f78e13b0f45d0a116ea94c33273d82c2c975160d4e06f60756"
-    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.5+0/Lavapipe.v26.2.5.x86_64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Lavapipe_jll.jl/releases/download/Lavapipe-v26.2.6+0/Lavapipe.v26.2.6.x86_64-linux-musl-cxx11.tar.gz"

@@ -2,14 +2,13 @@
 export libvulkan_lvp, lvp_icd
 
 using Zlib_jll
-using Expat_jll
 using Zstd_jll
 using CompilerSupportLibraries_jll
 JLLWrappers.@generate_wrapper_header("Lavapipe")
 JLLWrappers.@declare_library_product(libvulkan_lvp, "@rpath/libvulkan_lvp.dylib")
 JLLWrappers.@declare_file_product(lvp_icd)
 function __init__()
-    JLLWrappers.@generate_init_header(Zlib_jll, Expat_jll, Zstd_jll, CompilerSupportLibraries_jll)
+    JLLWrappers.@generate_init_header(Zlib_jll, Zstd_jll, CompilerSupportLibraries_jll)
     JLLWrappers.@init_library_product(
         libvulkan_lvp,
         "lib/libvulkan_lvp.dylib",
@@ -22,10 +21,12 @@ function __init__()
     )
 
     JLLWrappers.@generate_init_footer()
-    let sep = Sys.iswindows() ? ';' : ':',
-    found = split(get(ENV, "VK_ADD_DRIVER_FILES", ""), sep; keepempty=false)
-    if !(lvp_icd in found)
-        ENV["VK_ADD_DRIVER_FILES"] = join(vcat(found, lvp_icd), sep)
+    let sep = Sys.iswindows() ? ";" : ":",
+    found = get(ENV, "VK_ADD_DRIVER_FILES", "")
+    if isempty(found)
+        ENV["VK_ADD_DRIVER_FILES"] = lvp_icd
+    elseif !occursin(sep * lvp_icd * sep, sep * found * sep)
+        ENV["VK_ADD_DRIVER_FILES"] = found * sep * lvp_icd
     end
 end
 
